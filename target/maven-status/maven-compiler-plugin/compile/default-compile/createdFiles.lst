@@ -1,0 +1,8 @@
+com/miniproject/foodorders/SeedData.class
+com/miniproject/foodorders/Role.class
+com/miniproject/foodorders/OrderService.class
+com/miniproject/foodorders/AuthService.class
+com/miniproject/foodorders/MongoUtil.class
+com/miniproject/foodorders/MenuService.class
+com/miniproject/foodorders/OrderStatus.class
+com/miniproject/foodorders/Main.class
